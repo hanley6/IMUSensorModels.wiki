@@ -41,3 +41,7 @@ To generate a one-sided power spectral density plot with data collected at a rou
 # References
 
 [1] H. Hou. "Modeling Inertial Sensors Errors Using Allan Variance." M.S. Thesis. Department of Geomatics Engineering. University of Calgary. Calgary, AB. 2004.
+
+[2] P. Petkov and T. Slavov. "Stochastic Modeling of MEMS Inertial Sensors." Cybernetics and Information Technologies. Vol. 10. No. 2. pp. 31-40. 2010.
+ 
+[3] 

@@ -44,4 +44,4 @@ To generate a one-sided power spectral density plot with data collected at a rou
 
 [2] P. Petkov and T. Slavov. "Stochastic Modeling of MEMS Inertial Sensors." Cybernetics and Information Technologies. Vol. 10. No. 2. pp. 31-40. 2010.
  
-[3] 
+[3] D. H. Titterton and J. L. Weston. _Strapdown Inertial Navigation Technology_. Institution of Engineering and Technology. 2nd Edition. 2004.

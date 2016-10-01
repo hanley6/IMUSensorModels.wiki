@@ -31,7 +31,7 @@ To generate a one-sided power spectral density plot with data collected at a rou
 
 # Creating a model from Allan Deviation and Power Spectral Density Plots
 
-[Blah blah blah](https://cloud.githubusercontent.com/assets/17171944/19011442/aa4d7d52-875a-11e6-992c-3a8cab975b8d.JPG)
+![Blah blah blah](https://cloud.githubusercontent.com/assets/17171944/19011442/aa4d7d52-875a-11e6-992c-3a8cab975b8d.JPG)
 
 # Simulating the model
 

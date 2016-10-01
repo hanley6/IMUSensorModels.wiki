@@ -4,7 +4,7 @@ This work was initially completed because it is desirable to properly model the 
 
 # Creating Allan Variance Plots and Power Spectral Densities from Data
 
-To generate an Allan variance plot with data collected at a roughly fixed frequency, simply use the allan.m function in the Matlab Data Analysis Tools Folder. Then simply input the entire set of measurements, the frequency at which the data was collected, and the number of discrete points desired on the Allan variance plot. To plot simply generate a log-log plot of the time window and square of the standard deviation output. See the example below and the first few lines of main.m under the Matlab Example folder.
+To generate an Allan variance plot with data collected at a roughly fixed frequency, simply use the allan.m function in the Matlab Data Analysis Tools folder. Then simply input the entire set of measurements, the frequency at which the data was collected, and the number of discrete points desired on the Allan variance plot. To plot simply generate a log-log plot of the time window and square of the standard deviation output. See the example below and the first few lines of main.m under the Matlab Example folder.
 
     [T,sigma] = allan(meas,fs,pts);
 
@@ -16,6 +16,18 @@ To generate an Allan variance plot with data collected at a roughly fixed freque
 
 ![](https://cloud.githubusercontent.com/assets/17171944/19010751/68584d78-874b-11e6-922b-852806adb259.png)
 
+To generate a one-sided power spectral density plot with data collected at a roughly fixed frequency, simply use the computePowerSpectralDensities.m function in the Matlab Data Analysis Tools folder. The simply input the entire set of measurements and the frequency at which the data was collected. To plot simply generate a log-log plot of the frequency and power spectral density output. See the example below and the first few lines of main.m under the Matlab Example folder.
+
+    [Pxx,f] = computePowerSpectralDensities( meas,fs );
+
+    figure(1)
+    loglog(f,Pxx)
+    xlabel('Frequency (Hz)')
+    ylabel('Power')
+    title('PSD Plot')
+    grid on;
+
+![](https://cloud.githubusercontent.com/assets/17171944/19011009/eb63459c-8750-11e6-91d8-28b3bad48258.png)
 
 # Creating a model from Allan Deviation and Power Spectral Density Plots
 

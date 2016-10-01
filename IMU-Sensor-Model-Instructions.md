@@ -37,6 +37,20 @@ The Allan deviation plot provides quite a bit of information about the stochasti
 
 ![](https://cloud.githubusercontent.com/assets/17171944/19012991/201bc8c0-878a-11e6-8c36-b301b732da29.JPG)
 
+B
+
+K
+
+T
+
+bias
+
+sig_meas
+
+rrw
+
+sig_w
+
 # Simulating the model
 
 

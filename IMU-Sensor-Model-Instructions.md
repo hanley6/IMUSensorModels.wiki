@@ -37,7 +37,11 @@ The Allan deviation plot provides quite a bit of information about the stochasti
 
 Ultimately, we say that: 
 
-                         noise = Angle Random Walk + Bias Instability + Rate Random Walk.
+                         noise = Angle Random Walk + x + Rate Random Walk.
+
+Here we say that the bias instability term (x) is described by a discrete time equation of motion
+
+                         x(k+1) = a_d x(k) + b_d \eta(k)
 
 ![](https://cloud.githubusercontent.com/assets/17171944/19012991/201bc8c0-878a-11e6-8c36-b301b732da29.JPG)
 

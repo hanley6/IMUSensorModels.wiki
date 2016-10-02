@@ -37,27 +37,11 @@ The Allan deviation plot provides quite a bit of information about the stochasti
 
 Ultimately, we say that: 
 
-                         noise = Angle Random Walk + x + Rate Random Walk.
+                         noise = Angle Random Walk + Bias Instability + Rate Random Walk.
 
-Here we say that the bias instability term (x) is described by a discrete time equation of motion
-
-                         x(k+1) = a_d x(k) + b_d $\eta$(k)
+The descriptions of each of these terms are described in [2] and coefficients are ultimately taken from both power spectral density and Allan variance plots as can be seen below. See the example main.m under the Matlab Example folder for a description of how to find the appropriate coefficients given a set of data. A practice set of data (Data002.mat) is provided in the Matlab Example folder.
 
 ![](https://cloud.githubusercontent.com/assets/17171944/19012991/201bc8c0-878a-11e6-8c36-b301b732da29.JPG)
-
-B
-
-K
-
-T
-
-bias
-
-sig_meas
-
-rrw
-
-sig_w
 
 # Simulating the model
 

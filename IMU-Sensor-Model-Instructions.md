@@ -45,9 +45,11 @@ The descriptions of each of these terms are described in [2] and coefficients ar
 
 # Simulating the model
 
-Given the appropriate set of coefficients the sensor model can be run using either the C++ class, SensorModel, or the Matlab functions SensorStocModel.m and SensorDetModel.m. For the Matlab case, an example is provided in the main.m file in the Matlab Example folder. For the C++ case, an example is provided in the SensorModel folder. 
+Given the appropriate set of coefficients, the sensor model can be run using either the C++ class, SensorModel, or the Matlab functions SensorStocModel.m and SensorDetModel.m. For the Matlab case, an example is provided in the main.m file in the Matlab Example folder. For the C++ case, an example is provided in the SensorModel folder. 
 
 # A Note on Deterministic Error Sources
+
+Our C++ class and Matlab function both account for two types of deterministic errors: scale factor and turn-on bias. See [3] for more details on deterministic IMU sensor errors. 
 
 # References
 

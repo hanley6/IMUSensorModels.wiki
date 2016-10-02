@@ -35,6 +35,10 @@ The Allan deviation plot provides quite a bit of information about the stochasti
 
 ![](https://cloud.githubusercontent.com/assets/17171944/19011442/aa4d7d52-875a-11e6-992c-3a8cab975b8d.JPG)
 
+Ultimately, we say that: 
+
+                         noise = Angle Random Walk + Bias Instability + Rate Random Walk.
+
 ![](https://cloud.githubusercontent.com/assets/17171944/19012991/201bc8c0-878a-11e6-8c36-b301b732da29.JPG)
 
 B

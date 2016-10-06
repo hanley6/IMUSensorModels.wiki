@@ -11,7 +11,8 @@ We believe this is an error. The equation should actually be:
 
 ![eq6rev](https://cloud.githubusercontent.com/assets/17171944/19140396/619e9ebe-8b52-11e6-8202-7270ac5e8217.JPG)
 
-(2) In Equation 9, the definition of ![image](https://cloud.githubusercontent.com/assets/17171944/19140423/a912cdf6-8b52-11e6-84f8-e90f4d53a117.png) is never stated. We define this term as:
+(2) In Equation 9, the definition of ![image](https://cloud.githubusercontent.com/assets/17171944/19140452/fe9d9d46-8b52-11e6-937e-bdf99adf19eb.png)
+ is never stated. We define this term as:
 
 ![image](https://cloud.githubusercontent.com/assets/17171944/19140444/e42bc938-8b52-11e6-9808-6abc7b76a841.png)
 

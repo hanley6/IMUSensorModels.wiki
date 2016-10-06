@@ -5,6 +5,12 @@ We rely on [1] for developing our stochastic model of any IMU sensor. There appe
 
 (1) Equation 6 in the paper is listed as: 
 
+![eq6](https://cloud.githubusercontent.com/assets/17171944/19140389/4c743940-8b52-11e6-8308-60467b9eb572.JPG)
+
+We believe this is an error. The equation should actually be:
+
+
+![eq6rev](https://cloud.githubusercontent.com/assets/17171944/19140396/619e9ebe-8b52-11e6-8202-7270ac5e8217.JPG)
 
 
 

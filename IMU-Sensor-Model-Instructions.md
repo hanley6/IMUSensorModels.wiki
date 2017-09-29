@@ -43,6 +43,10 @@ The descriptions of each of these terms are described in [2] and coefficients ar
 
 ![](https://cloud.githubusercontent.com/assets/17171944/19012991/201bc8c0-878a-11e6-8c36-b301b732da29.JPG)
 
+# Kalibr IMU Model now available
+
+In the Matlab Stochastic IMU model, we also include a file SensorStocModel_Kalibr.m, which contains a much simpler IMU model used in the ETH ASL Kalibr package (https://github.com/ethz-asl/kalibr/wiki). This model considers only the IMU sampling rate, angle (velocity) random walk, and the rate random walk of an IMU.
+
 # Simulating the model
 
 Given the appropriate set of coefficients, the sensor model can be run using either the C++ class, SensorModel, or the Matlab functions SensorStocModel.m and SensorDetModel.m. For the Matlab case, an example is provided in the main.m file in the Matlab Example folder. For the C++ case, an example is provided in the SensorModel folder. 
